@@ -68,6 +68,6 @@ Throughout these notebooks, I focused on:
 
 **Author:** Rudraksh Ramekar  
 📍 *B.E. Computer Science (Data Science)*  
-🔗 [LinkedIn](https://www.linkedin.com/rudrx75) • [GitHub](https://github.com/roxton75)  
+🔗 [LinkedIn](https://www.linkedin.com/rudrx75) • [GitHub](https://github.com/roxton75) • [Kaggle](https://kaggle.com/rudrx75)
 
 
